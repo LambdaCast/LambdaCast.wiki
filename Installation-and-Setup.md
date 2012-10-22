@@ -72,7 +72,39 @@ To run the transcoding yourself you would need to install ffmpeg, since it conta
 
 # Deployment
 
-Of course the runserver command is not mend for deployment. To deploy the service I recommend using an Apache2 web server with mod_wsgi. To do so you will also need to install the wsgiref for Python. There is a wsgi file in the apache directory. To deploy OwnTube you need to run the commands above but you shuld enter a MySQL or PostgreSQL Server in your settings file. For this you will need to install the mysql egg for python (or PostgreSQL), on Debian or Ubuntu this is made by:
+Of course the runserver command is not mend for deployment. To deploy the service I recommend using an Apache2 web server with mod_wsgi. To do so you will also need to install the wsgiref for Python. There is a wsgi file in the apache directory. This is an example for a apache2 config file:
+
+```bash
+ <VirtualHost owntube.example.com:80>
+        ServerName owntube.pltzchn.de
+	WSGIDaemonProcess owntube-wsgi user=www-data processes=2 maximum-requests=500 threads=1
+        WSGIScriptAlias / /opt/OwnTube/apache/django.wsgi
+        Alias /static /opt/OwnTube/static_files
+	Alias /media /opt/OwnTube/media
+
+        <Directory />
+                AllowOverride None
+        </Directory>
+
+        <Directory /opt/OwnTube/>
+
+                AllowOverride None
+                Order allow,deny
+                allow from all
+        </Directory>
+
+        <Directory /opt/OwnTube/static_folder>
+                Order deny,allow
+                Allow from all
+        </Directory>
+
+        ErrorLog /var/log/apache2/error_owntube.log
+        LogLevel debug
+	CustomLog /var/log/apache2/access_owntube.log combine
+</VirtualHost>
+```
+
+To deploy OwnTube you need to run the commands above but you shuld enter a MySQL or PostgreSQL Server in your settings file. For this you will need to install the mysql egg for python (or PostgreSQL), on Debian or Ubuntu this is made by:
 
 ```bash
 apt-get install python-mysqldb
