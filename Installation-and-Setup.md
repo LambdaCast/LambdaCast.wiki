@@ -113,6 +113,12 @@ pip install MySQL-python
 
 And you will need to install a Transmission if you want to use the Bittorrent feature. We are planning to integrate WebSeed (so that you don't need a running Transmission) but right now you would to install your own. There are several guides out there how to install a transmission deamon
 
+Before you can run your Apache Server you will need to run the collectstatic command
+
+```bash
+python manage.py collectstatic
+```
+
 # Tasks
 
 Django tasks needs a deamon to run which is then used to execute the python commands. The Problem there is, that this user needs to be the web server user (so in the Debian case thats www-data). To do so:
