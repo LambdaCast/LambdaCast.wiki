@@ -1,1 +1,5 @@
-Welcome to the OwnTube wiki!
+This wiki is here to collect Tipps and Tricks.
+
+Important Pages:
+
+[Installation](https://github.com/Piratenfraktion-Berlin/OwnTube/wiki/Installation-and-Setup)
