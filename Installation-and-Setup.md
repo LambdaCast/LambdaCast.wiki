@@ -111,6 +111,18 @@ apt-get install python-mysqldb
 pip install MySQL-python
 ```
 
+Please note that there was an reported issue with Mysql's transaction management and django-tasks [see](https://code.google.com/p/django-tasks/issues/detail?id=17)
+To avoid that issue change the Transaction Isolation Level in your DATABASES configuration.
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql', # Add 'postgresql_psycopg2', 'mysql', 'sqlite3' or 'oracle'.
+        ...
+        'OPTIONS': { "init_command": "SET storage_engine=INNODB, SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED", }  
+    }
+}
+```
+
 And you will need to install a Transmission if you want to use the Bittorrent feature. We are planning to integrate WebSeed (so that you don't need a running Transmission) but right now you would to install your own. There are several guides out there how to install a transmission deamon
 
 Before you can run your Apache Server you will need to run the collectstatic command
