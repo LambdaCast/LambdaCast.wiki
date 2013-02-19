@@ -1,3 +1,3 @@
-[**Installation**](/Installation)
+[**Installation**](/TheRadialActive/LambdaCast/wiki/Installation)
 
-[**Customize**](/Custom-Look)
+[**Customize**](/TheRadialActive/LambdaCast/wiki/Customize)
