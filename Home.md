@@ -1,3 +1,3 @@
-[Installation](/Installation)
+[**Installation**](/Installation)
 
-[Customize](/Custom-Look)
+[**Customize**](/Custom-Look)
