@@ -35,13 +35,13 @@ pip install -r dependencies.txt
 First copy your the example settings file to make it your "real" settings file
 
 ```bash
-cp owntube/settings.example.py owntube/settings.py
+cp lambdaproject/settings.example.py lambdaproject/settings.py
 ```
 
 Second edit your settings file with your favorite text editor
 
 ```bash
-vi owntube/settings.py
+vi lambdaproject/settings.py
 ```
 
 You probably want to set Debug to True and you will need to edit your virtualenv path (In my case /home/user/Desktop/LambdaCast/.venv) and the ABSOLUTE_PATH to the LambdaCast folder in the settings accordantly.
@@ -76,8 +76,8 @@ Of course the runserver command is not mend for deployment. To deploy the servic
 
 ```bash
  <VirtualHost lambda.example.com:80>
-        ServerName lambda.pltzchn.de
-	WSGIDaemonProcess owntube-wsgi user=www-data processes=2 maximum-requests=500 threads=1
+        ServerName lambda.example.com
+	WSGIDaemonProcess lambdaproject-wsgi user=www-data processes=2 maximum-requests=500 threads=1
         WSGIScriptAlias / /opt/LambdaCast/apache/django.wsgi
         Alias /static /opt/LambdaCast/static_files
 	Alias /media /opt/LambdaCast/media
@@ -86,25 +86,25 @@ Of course the runserver command is not mend for deployment. To deploy the servic
                 AllowOverride None
         </Directory>
 
-        <Directory /opt/OwnTube/>
+        <Directory /opt/LambdaCast/>
 
                 AllowOverride None
                 Order allow,deny
                 allow from all
         </Directory>
 
-        <Directory /opt/OwnTube/static_folder>
+        <Directory /opt/LambdaCast/static_folder>
                 Order deny,allow
                 Allow from all
         </Directory>
 
-        ErrorLog /var/log/apache2/error_owntube.log
+        ErrorLog /var/log/apache2/error_lambdaproject.log
         LogLevel debug
-	CustomLog /var/log/apache2/access_owntube.log combine
+	CustomLog /var/log/apache2/access_lambdaproject.log combine
 </VirtualHost>
 ```
 
-To deploy OwnTube you need to run the commands above but you shuld enter a MySQL or PostgreSQL Server in your settings file. For this you will need to install the mysql egg for python (or PostgreSQL), on Debian or Ubuntu this is made by:
+To deploy LambdaCast you need to run the commands above but you shuld enter a MySQL or PostgreSQL Server in your settings file. For this you will need to install the mysql egg for python (or PostgreSQL), on Debian or Ubuntu this is made by:
 
 ```bash
 apt-get install python-mysqldb
@@ -123,8 +123,6 @@ DATABASES = {
 }
 ```
 
-And you will need to install a Transmission if you want to use the Bittorrent feature. We are planning to integrate WebSeed (so that you don't need a running Transmission) but right now you would to install your own. There are several guides out there how to install a transmission deamon
-
 Before you can run your Apache Server you will need to run the collectstatic command
 
 ```bash
@@ -137,7 +135,7 @@ Django tasks needs a deamon to run which is then used to execute the python comm
 
 ```bash
 sudo su www-data
-cd /path/to/owntube
+cd /path/to/LambdaProject
 source .venv/bin/activate
 python manage.py taskd start
 exit
