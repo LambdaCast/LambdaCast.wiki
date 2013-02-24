@@ -7,8 +7,6 @@ First you'll need to have Python, pip and virtual_env on your device. If you don
 ```bash
 git clone git@github.com:TheRadialActive/LambdaCast.git
 cd LambdaCast
-git submodule init
-git submodule update
 ```
 
 # Setup your virtualenv
