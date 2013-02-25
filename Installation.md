@@ -61,6 +61,7 @@ This should ask you for your admin crendentials (if you answer 'yes' (you should
 Now you can run a local test server with the command
 
 ```bash
+python manage.py taskd start
 python manage.py runserver
 ```
 
