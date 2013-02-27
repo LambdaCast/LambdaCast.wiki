@@ -5,7 +5,7 @@ First you'll need to have Python, pip and virtual_env on your device. If you don
 # Clone the repository
 
 ```bash
-git clone git@github.com:TheRadialActive/LambdaCast.git
+git clone git://github.com/TheRadialActive/LambdaCast.git
 cd LambdaCast
 ```
 
