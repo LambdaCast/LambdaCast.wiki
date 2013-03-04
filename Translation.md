@@ -25,7 +25,7 @@ msgstr "Bonjour Bonjour Bonjour"
 
 If you have finished your translation or **you just want to get the translations to work** you have to execute:
 
-`django-admin.py compilemesssages`
+`django-admin.py compilemessages`
 
 in your root directory, so you have an .mo file like
 
