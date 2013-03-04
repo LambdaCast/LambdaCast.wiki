@@ -56,6 +56,12 @@ python manage.py migrate
 
 This should ask you for your admin crendentials (if you answer 'yes' (you should)) and then migrate all database settings.
 
+# Compile translations
+
+```bash
+django-admin.py compilemesssages
+```
+
 # Run your test server
 
 Now you can run a local test server with the command
