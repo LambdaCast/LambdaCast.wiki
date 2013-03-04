@@ -59,7 +59,7 @@ This should ask you for your admin crendentials (if you answer 'yes' (you should
 # Compile translations
 
 ```bash
-django-admin.py compilemesssages
+django-admin.py compilemessages
 ```
 
 # Run your test server
