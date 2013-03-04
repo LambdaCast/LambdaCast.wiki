@@ -12,11 +12,10 @@ Open the translation file
 
 There you can add your translation like this:
 
-`#: livestream/feeds.py:16
-
+```#: livestream/feeds.py:16
 msgid "The next streamings"
-
-msgstr "Bonjour Bonjour Bonjour" `
+msgstr "Bonjour Bonjour Bonjour" 
+```
 
 If you have finished your translation or **you just want to get the translations to work** you have to execute:
 
