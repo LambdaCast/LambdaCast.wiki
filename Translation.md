@@ -1,3 +1,4 @@
+
 # How to create a translation
 
 At first you have to go into the root folder (this is not lambaproject or videos). (If you are on a local machine in dev-mode, you should activate virtualenv as described on the Installation page) Then you insert into your terminal:
@@ -12,10 +13,13 @@ Open the translation file
 
 There you can add your translation like this:
 
-```#: livestream/feeds.py:16
+```
+#: livestream/feeds.py:16
 msgid "The next streamings"
 msgstr "Bonjour Bonjour Bonjour" 
 ```
+
+# Compile your translation
 
 If you have finished your translation or **you just want to get the translations to work** you have to execute:
 
@@ -24,5 +28,8 @@ If you have finished your translation or **you just want to get the translations
 in your root directory, so you have an .mo file like
 
 `locale/fr/LC_MESSAGES/django.mo`
+
+
+# Alternative Instructions
 
 If you're German-speaking you can use this awesome instruction: http://stefanimhoff.de/notiz/lokalisierung-von-projekten-mit-django/
