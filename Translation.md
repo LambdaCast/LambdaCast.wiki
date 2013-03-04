@@ -1,0 +1,10 @@
+# How to create a translation
+
+At first you have to go into the root folder (this is not lambaproject or videos). (If you are on a local machine in dev-mode, you should activate virtualenv as described on the Installation page) Then you insert into your terminal:
+`django-admin.py makemessages -l fr`
+Then in the locale folder you find in the root directory there will be a new folder called what you inserted as language (here: french so it will be "fr"). [Here](http://www.i18nguy.com/unicode/language-identifiers.html) you will find a list of translation shorts.
+
+Open the translation file
+`locale/fr/LC_MESSAGES/django.po'
+
+More coming soon...
