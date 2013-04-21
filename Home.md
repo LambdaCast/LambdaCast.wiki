@@ -1,7 +1,7 @@
 # TEST
 
-# [**Installation**](/TheRadialActive/LambdaCast/wiki/Installation)
+# [**Installation**](/LambdaCast/LambdaCast/wiki/Installation)
 
-# [**Customize**](/TheRadialActive/LambdaCast/wiki/Customize)
+# [**Customize**](/LambdaCast/LambdaCast/wiki/Customize)
 
-# [**Translation**](/TheRadialActive/LambdaCast/wiki/Translation)
+# [**Translation**](/LambdaCast/LambdaCast/wiki/Translation)
