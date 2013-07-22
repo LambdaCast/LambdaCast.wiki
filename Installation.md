@@ -15,7 +15,7 @@ Virtualenv is used to have a environment where you can install all the required 
 
 ```bash
 virtualenv .venv
-source .venv/bin/activate
+source .venv/bin/activate #under linux you should use the bash, zsh has problems
 ```
 
 Now you should see a (.venv) in front of you command prompt. This tells you that the virtalenv is activated
