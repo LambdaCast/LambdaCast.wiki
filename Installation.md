@@ -1,6 +1,6 @@
 # Requirements
 
-First you'll need to have Python, pip and virtual_env on your device. If you don't have them you should install this. Please Google it, it's not that hard ;)
+First you'll need to have Python 2.7, pip and virtual_env on your device. If you don't have them you should install this. Please Google it, it's not that hard ;)
 
 # Clone the repository
 
@@ -11,7 +11,7 @@ cd LambdaCast
 
 # Setup your virtualenv
 
-Virtualenv is used to have a environment where you can install all the required Python packages (eggs in Python) without side effects on your system. To do so just enter these commands:
+Virtualenv is used to have an environment where you can install all the required Python packages (eggs in Python) without side effects on your system. To do so just enter these commands:
 
 ```bash
 virtualenv .venv
@@ -30,19 +30,19 @@ pip install -r dependencies.txt
 
 # Make your settings
 
-First copy your the example settings file to make it your "real" settings file
+First copy your the example settings file to make it your "real" settings file. **If you are a developer you do not need a local.py settings file.** The defaults in lambdaproject/settings/base.py will be enough.
 
 ```bash
-cp lambdaproject/settings.example.py lambdaproject/settings.py
+cp lambdaproject/settings/local.example.py lambdaproject/settings/local.py
 ```
 
-Second edit your settings file with your favorite text editor
+Second edit your settings file with your favorite text editor and change everything for your belongings.
 
 ```bash
-vi lambdaproject/settings.py
+vi lambdaproject/settings/local.py
 ```
 
-You probably want to set Debug to True and you will need to edit your virtualenv path (In my case /home/user/Desktop/LambdaCast/.venv) and the ABSOLUTE_PATH to the LambdaCast folder in the settings accordantly.
+You probably want to set Debug to True and you will need to edit your virtualenv path (In my case /home/user/Desktop/LambdaCast/.venv).
 Most important: Change your SECRET_KEY to something unique and random (maybe you want to use something like pwgen 128 1)
 
 # Initialize your database
@@ -54,7 +54,7 @@ python manage.py syncdb
 python manage.py migrate
 ```
 
-This should ask you for your admin crendentials (if you answer 'yes' (you should)) and then migrate all database settings.
+This should ask you for your admin credentials (if you answer 'yes' (you should)) and then migrate all database settings.
 
 # Compile translations
 
