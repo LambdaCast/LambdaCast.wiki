@@ -1,9 +1,7 @@
-# TEST
+## [**Installation**](/LambdaCast/LambdaCast/wiki/Installation)
 
-# [**Installation**](/LambdaCast/LambdaCast/wiki/Installation)
+## [**Customize**](/LambdaCast/LambdaCast/wiki/Customize)
 
-# [**Customize**](/LambdaCast/LambdaCast/wiki/Customize)
+## [**Translation**](/LambdaCast/LambdaCast/wiki/Translation)
 
-# [**Translation**](/LambdaCast/LambdaCast/wiki/Translation)
-
-# [**Bugtracker**](http://jira.coding4coffee.org/browse/LAMBDA)
+## [**Bugtracker**](http://jira.coding4coffee.org/browse/LAMBDA)
