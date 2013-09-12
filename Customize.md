@@ -1,5 +1,7 @@
-LambdaCast uses Twitter Bootstrap for its HTML and CSS. If you want LambdaCast to look like your corporate identity tells you, you should use [http://www.boottheme.com](BootTheme).
-Just go to the generator, enter the URL of your (or another) LambdaCast installation and customize your look like you want it. After you are done click CSS on the upper right. Copy the CSS to a new file in your LambdaCast/lambdaproject/static/bootstrap/css folder. Maybe you should name it bootstrap-mystyle.css but Im not telling you to ;)
+LambdaCast uses Twitter Bootstrap for its HTML and CSS. If you want LambdaCast to look like your corporate identity, you can just create a new css file (like bootstrap-mystyle.css) in LambdaCast/lambdaproject/static/bootstrap/css folder. 
+
+If you want just a fresh new unbootstrappy look, you can download one of these at [http://bootswatch.com/](http://bootswatch.com/) and also put it in a new css file like said before.
+
 Now you need to run the collectstatic command:
 
 ```bash
