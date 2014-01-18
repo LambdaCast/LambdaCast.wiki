@@ -11,3 +11,10 @@ python manage.py collectstatic
 ```
 
 Now you just need to edit the base.html file in LambdaCast/templates and change the css file in the <head> section.
+
+**Debugging for sending mails**
+If you are debugging comments and sending mails, then you should use the debugging mail server to check if emails got send.
+
+```bash
+python -m smtpd -n -c DebuggingServer localhost:1025
+```
