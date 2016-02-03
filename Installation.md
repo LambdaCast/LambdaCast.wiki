@@ -147,3 +147,7 @@ exit
 ```
 
 Please note that the user that runs this commands needs to have the right to write to /tmp for logging
+
+# Common Problems
+"My static directory isn't working. I don't see pictures, css and javascript."
+Anser: No problem. Stop the webserver. Just change the permissions of whole directory (resursive) to 0744 and restart the server.
