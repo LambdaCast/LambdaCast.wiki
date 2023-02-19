@@ -152,3 +152,9 @@ Please note that the user that runs this commands needs to have the right to wri
 #### "My static directory isn't working. I don't see pictures, css and javascript."
 
 Answer: No problem. Stop the webserver and change in lambdaproject/local.py the variable "DEBUG" to "True"
+
+# Docker Image for development
+
+From now on we want to make it way easier to develop, test and run LambdaCast. That's why we started a Dockerfile with some example database entries.
+
+Just copy the Dockerfile in the repo in a folder of your liking on your host system. Then execute `git clone https://github.com/LambdaCast/LambdaCast.git` in the same folder with the Docker file. With `docker build -t lc-app:0.1 .` you can build it. After that you run it via `docker run -it -p 8000:8000 lc-app:0.1`. Then you will be able to get access via your web browser http://0.0.0.0:8000 .
